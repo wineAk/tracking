@@ -25,6 +25,15 @@ npm run build
 
 `npm run build` first fetches Wikipedia data with Node.js and writes `src/data/wikipedia.json`, then generates a static Astro site in `dist/`.
 
+## Test
+
+```bash
+npm test
+npm run typecheck
+```
+
+The tests do not access Wikipedia or the tracking endpoints.
+
 ## Preview
 
 ```bash
