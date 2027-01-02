@@ -13,7 +13,7 @@ export type LinkListType = {
 };
 
 export function linkList(): LinkListType {
-  const repositoryName = import.meta.env.VITE_REPOSITORY_NAME;
+  const repositoryName = import.meta.env.VITE_REPOSITORY_NAME || "tracking";
   return {
     prod: [
       {

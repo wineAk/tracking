@@ -26,6 +26,16 @@ describe("linkList", () => {
     expect(new Set(paths).size).toBe(paths.length);
   });
 
+  // astro.config.ts の base と同じ既定値を使う
+  it.each([undefined, ""])("VITE_REPOSITORY_NAME が %j なら tracking 配下を参照する", (value) => {
+    vi.stubEnv("VITE_REPOSITORY_NAME", value);
+
+    const local = allLinks().filter((link) => link.script.startsWith("/"));
+
+    expect(local.length).toBeGreaterThan(0);
+    expect(local.every((link) => link.script.startsWith("/tracking/"))).toBe(true);
+  });
+
   it("ローカル配信のスクリプトが存在し、cid が cl_code と一致する", () => {
     const local = allLinks().filter((link) => link.script.startsWith("/"));
     expect(local.length).toBeGreaterThan(0);
