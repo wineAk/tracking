@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.2.4",
-    "@types/node": "^25",
+    "@types/node": "^26.6.12",
     "dotenv": "^17.4.2",
     "tailwindcss": "^4.2.4",
     "tsx": "^4.22.4",

@@ -4,7 +4,7 @@ Astro static site for switching tracking script environments and browsing pre-fe
 
 ## Requirements
 
-- Node.js 20+
+- Node.js 26 (LTS)。最低でも 22.12 以上が必要
 - npm
 
 ## Development
